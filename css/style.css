@@ -24,9 +24,16 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: aqua;
+    background-color: yellow;
     width: 55%;
     height: 100%;
+}
+
+.container-caroussel{
+    width: 100%;
+    height: 100%;
+    grid-column-start: 2;
+    transition: background-image 0.3s ease-in-out;
 }
 
 #caroussel-content{
@@ -36,13 +43,49 @@ body{
 }
 
 
-/* classes de cor */
-.bg-aqua{
-    background-color: aqua;
+
+.material-symbols-outlined{
+    font-size: 60px;
+    width: 60px;
+    height: 60px;
+    justify-content: center;
+    display: flex;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-image 0.5s ease;
+    
 }
 
+.material-symbols-outlined:hover{
+    background-color: antiquewhite;
+}
+
+.imgRosas{
+    background-image: url("../public/img/rosas.jpg");
+    background-size: cover;
+    width: 600px ; 
+    height: 600px;
+}
+
+.imgLirios{
+    background-image: url("../public/img/lirio.jpg");
+    background-size: cover;
+}
+
+.imgMargaridas{
+    background-image: url("../public/img/margarida.jpg");
+    background-size: cover;
+}
+
+
+
+/* classes de cor */
 .bg-tomato{
     background-color: tomato;
+}
+
+.bg-aqua{
+    background-color: aqua;
 }
 
 .bg-orange{
